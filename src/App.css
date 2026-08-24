@@ -1,0 +1,175 @@
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #fcf8ff;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.invitacion {
+  min-height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, #f4b3e5, #cca7f3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ESTRUCTURA DEL SOBRE */
+.sobre-contenedor {
+  position: relative;
+  width: 100%;
+  max-width: 580px; /* Tamaño compacto tipo carta */
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(130, 80, 160, 0.2);
+  border: 2px solid #f3d5f0;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+@media (max-width: 480px) {
+  .sobre-contenedor {
+    max-width: 90% !important; /* Se ajusta al ancho de la pantalla del celular */
+  }
+}
+
+/* TRIÁNGULO SUPERIOR (SOLAPA DEL SOBRE) */
+.sobre-solapa {
+  width: 0;
+  height: 0;
+  border-left: 190px solid transparent;
+  border-right: 190px solid transparent;
+  border-top: 110px solid #f6e1f3; /* Color lila suave para la pestaña */
+  margin: 0 auto;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+}
+
+/* CUERPO DEL SOBRE */
+.sobre-cuerpo {
+  position: relative;
+  z-index: 2;
+  padding: 80px 25px 35px 25px; /* Espacio superior para no tapar la solapa */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.sello-corazon {
+  font-size: 32px;
+  margin-bottom: 5px;
+  filter: drop-shadow(0 2px 5px rgba(0,0,0,0.1));
+}
+
+.titulo-sobre {
+  color: #b45f91;
+  font-size: 30px;
+  margin: 5px 0 0 0;
+  font-weight: bold;
+}
+
+.subtitulo-sobre {
+  color: #8250a0;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.mensaje-sobre {
+  color: #b45f91;
+  font-size: 13px;
+  line-height: 1.5;
+  max-width: 300px;
+  margin-bottom: 25px;
+  font-style: italic;
+}
+
+/* BOTÓN SELLO */
+.boton-sobre {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #a978d4, #b45f91);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(169, 120, 212, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.boton-sobre:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 22px rgba(169, 120, 212, 0.5);
+}
+
+/* MODAL SWEETALERT */
+.tarjeta-sweetalert {
+  border-radius: 28px !important;
+  padding: 20px !important;
+  max-width: 400px !important;
+  box-shadow: 0 15px 35px rgba(130, 80, 160, 0.25) !important;
+  border: 2px solid #ffd6e7 !important;
+}
+
+.titulo-sweetalert {
+  color: #b45f91 !important;
+  font-size: 20px !important;
+}
+
+.modal-invitacion {
+  color: #4a3b52;
+  font-family: 'Arial', sans-serif;
+}
+
+.modal-palabras {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #b45f91;
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+.modal-info {
+  background: #fdf5f9;
+  border-radius: 18px;
+  padding: 12px;
+  margin-bottom: 15px;
+  text-align: left;
+  border: 1px dashed #ffd6e7;
+}
+
+.modal-info p {
+  margin: 6px 0;
+  font-size: 13px;
+}
+
+.boton-maps-modal {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #ffd6e7;
+  color: #b45f91;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 20px;
+  font-size: 13px;
+  transition: transform 0.2s ease;
+}
+
+.boton-maps-modal:hover {
+  transform: scale(1.04);
+}
